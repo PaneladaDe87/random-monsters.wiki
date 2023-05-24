@@ -1,3 +1,12 @@
+# Shinto
+
+<img src="./images/shinto.png">
+
+- Type: Ground, Dirt
+- Gender: Male // Female
+- Description:
+  Shinto is a Randomon that inhabits caves and dark areas with 57°F or 16°C, your best food is basically bugs or, in specific case, its cannibalism, but its so much rare
+
 # Strypon
 
 - Type: Fly
