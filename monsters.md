@@ -1,6 +1,6 @@
 # Shinto
 
-![](./Images/Shinto.png)
+![](https://github.com/PaneladaDe87/random-monsters/blob/1d771b13a4ef54f9bfa426ac01892764156c2233/images/Shinto.png)
 
 - Type: Ground, Dirt
 - Gender: Male // Female
