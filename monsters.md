@@ -9,6 +9,8 @@
 
 # Shitno
 
+![](https://github.com/PaneladaDe87/random-monsters/blob/ca0556bde9f979e45edaf5be66f60d957b23e8f3/images/Shitno.png)
+
 - Type: Ground
 - Gender: Male // Female
 - Description:
