@@ -1,6 +1,6 @@
 # Shinto
 
-<img src="./images/shinto.png">
+<img src="./images/Shinto.png">
 
 - Type: Ground, Dirt
 - Gender: Male // Female
