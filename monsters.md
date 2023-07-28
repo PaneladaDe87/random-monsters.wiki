@@ -22,3 +22,9 @@
 - Gender: Female
 - Description: 
   Strypon is a Randomon that inhabits swamps and flooded areas with a high abundance of food, such as bugs and honeycombs. It stands at less than 1 meter in height and has two wings that resemble those of an airplane. Despite its small size, it weighs around 1 kilogram.
+
+# Strepon
+
+- Type: Fly, Normal
+- Gender: Male
+- Description: Strepon is a male form of Strypon, it stands less than 1.11 meters height and 2 kilograms and produce a liquid that is literally her sperm, but its nutritive for every randomon, Strepon inhabits in swamp or flooded areas with high abundance of bugs
